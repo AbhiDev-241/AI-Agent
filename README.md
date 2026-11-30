@@ -119,7 +119,7 @@ Before running this project, make sure you have:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gemini-research-agent.git
+git clone https://github.com/AbhiDev-241/AI-Agent/gemini-research-agent.git
 ```
 
 Navigate to the project directory:
@@ -128,7 +128,6 @@ Navigate to the project directory:
 cd gemini-research-agent
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ### Step 2: Create a Virtual Environment
 
