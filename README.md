@@ -444,4 +444,30 @@ This project demonstrates practical concepts involved in building AI agents:
 
 ---
 
-## 🤝 Con
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+To contribute:
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Run the unit tests.
+5. Submit a pull request.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👨‍💻 Author
+
+GitHub : https://github.com/AbhiDev-241/AI-Agent
+
+⭐ If you find this project useful, consider giving the repository a star!
